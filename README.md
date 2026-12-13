@@ -4,6 +4,8 @@ Code for our paper "A Joint Cross-Attention Model for Audio-Visual Fusion in Dim
 > **Related work · CVPR Workshops 2025**
 > What if the face and voice offer little complementary information? [GRJCA and HGRJCA](https://praveena2j.github.io/grjca/) let each stream retain its original features alongside joint cross-attention outputs. [Try both PyTorch blocks on CPU](https://github.com/praveena2j/ABAW8#try-both-blocks-on-cpu).
 
+When choosing a facial encoder, compare [semi-supervised expression recognition methods](https://github.com/praveena2j/awesome-Weakly-Supervised-Facial-Behavior-Analysis#classification-incomplete) by their labelled data budget in our IEEE TAFFC review guide.
+
 ## Citation
 
 If you find this code useful for your research, please cite our paper.
