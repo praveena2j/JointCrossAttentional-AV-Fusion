@@ -1,6 +1,9 @@
 # JointCrossAttention for AV-Fusion
 Code for our paper "A Joint Cross-Attention Model for Audio-Visual Fusion in Dimensional Emotion Recognition" submitted to ABAW3 challenge conducted with CVPR 2022. 
 
+> **Related work · CVPR Workshops 2025**
+> What if the face and voice offer little complementary information? [GRJCA and HGRJCA](https://praveena2j.github.io/grjca/) let each stream retain its original features alongside joint cross-attention outputs. [Try both PyTorch blocks on CPU](https://github.com/praveena2j/ABAW8#try-both-blocks-on-cpu).
+
 ## Citation
 
 If you find this code useful for your research, please cite our paper.
